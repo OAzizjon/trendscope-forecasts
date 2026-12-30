@@ -1,0 +1,52 @@
+issue_date,market,series,months,first_month,last_month,forecast,low,high,prior_year,method,signal
+2026-12-30,Austin,AUST448BP1FH,1,2027-01,2027-01,991,669,1066,991,Same months last year,No clear change
+2026-12-30,Austin,AUST448BP1FH,3,2027-01,2027-03,3934,3271,4014,3934,Same months last year,No clear change
+2026-12-30,Austin,AUST448BP1FH,6,2027-01,2027-06,8197,6895,8197,8193,Seasonal profile,No clear change
+2026-12-30,Dallas–Fort Worth,DALL148BP1FH,1,2027-01,2027-01,2837,2100,3102,2496,Seasonal profile,No clear change
+2026-12-30,Dallas–Fort Worth,DALL148BP1FH,3,2027-01,2027-03,9557,7227,10112,9518,Seasonal profile,No clear change
+2026-12-30,Dallas–Fort Worth,DALL148BP1FH,6,2027-01,2027-06,20416,15985,21078,20706,Seasonal profile,No clear change
+2026-12-30,Houston,HOUS448BP1FH,1,2027-01,2027-01,3322,2460,3658,3256,Seasonal profile,No clear change
+2026-12-30,Houston,HOUS448BP1FH,3,2027-01,2027-03,11333,9184,11591,11590,Seasonal profile,No clear change
+2026-12-30,Houston,HOUS448BP1FH,6,2027-01,2027-06,22904,19391,24055,24071,Seasonal profile,No clear change
+2026-12-30,Phoenix,PHOE004BP1FH,1,2027-01,2027-01,1858,1152,1959,1584,Seasonal profile,No clear change
+2026-12-30,Phoenix,PHOE004BP1FH,3,2027-01,2027-03,5992,4152,5992,6046,Seasonal profile,No clear change
+2026-12-30,Phoenix,PHOE004BP1FH,6,2027-01,2027-06,11721,8335,11721,11966,Seasonal profile,No clear change
+2026-12-30,Atlanta,ATLA013BP1FH,1,2027-01,2027-01,1612,1101,1720,1478,Seasonal profile,No clear change
+2026-12-30,Atlanta,ATLA013BP1FH,3,2027-01,2027-03,5248,4109,5248,5179,Seasonal profile,No clear change
+2026-12-30,Atlanta,ATLA013BP1FH,6,2027-01,2027-06,10773,8790,10773,11034,Seasonal profile,No clear change
+2026-12-30,Charlotte,CHAR737BP1FH,1,2027-01,2027-01,1070,740,1077,1063,Seasonal profile,No clear change
+2026-12-30,Charlotte,CHAR737BP1FH,3,2027-01,2027-03,3437,2529,3437,3419,Seasonal profile,No clear change
+2026-12-30,Charlotte,CHAR737BP1FH,6,2027-01,2027-06,6902,4948,6902,6827,Seasonal profile,No clear change
+2026-12-30,Tampa,TAMP312BP1FH,1,2027-01,2027-01,1166,944,1323,1120,Seasonal profile,No clear change
+2026-12-30,Tampa,TAMP312BP1FH,3,2027-01,2027-03,3437,2738,3686,3450,Seasonal profile,No clear change
+2026-12-30,Tampa,TAMP312BP1FH,6,2027-01,2027-06,7078,5208,7650,7037,Seasonal profile,No clear change
+2026-12-30,Orlando,ORLA712BP1FH,1,2027-01,2027-01,984,587,1142,956,Seasonal profile,No clear change
+2026-12-30,Orlando,ORLA712BP1FH,3,2027-01,2027-03,2990,2007,3263,2982,Seasonal profile,No clear change
+2026-12-30,Orlando,ORLA712BP1FH,6,2027-01,2027-06,6609,4757,7144,6534,Seasonal profile,No clear change
+2026-12-30,Nashville,NASH947BP1FH,1,2027-01,2027-01,922,701,976,782,Seasonal profile,No clear change
+2026-12-30,Nashville,NASH947BP1FH,3,2027-01,2027-03,3071,2680,3071,2931,Seasonal profile,No clear change
+2026-12-30,Nashville,NASH947BP1FH,6,2027-01,2027-06,6605,5964,6605,6457,Seasonal profile,No clear change
+2026-12-30,Seattle,SEAT653BP1FH,1,2027-01,2027-01,538,427,606,538,Same months last year,No clear change
+2026-12-30,Seattle,SEAT653BP1FH,3,2027-01,2027-03,1568,1305,1650,1568,Same months last year,No clear change
+2026-12-30,Seattle,SEAT653BP1FH,6,2027-01,2027-06,3323,3013,3441,3323,Same months last year,No clear change
+2026-12-30,Denver,DENV708BP1FH,1,2027-01,2027-01,583,352,664,465,Seasonal profile,No clear change
+2026-12-30,Denver,DENV708BP1FH,3,2027-01,2027-03,1837,1360,2082,1815,Seasonal profile,No clear change
+2026-12-30,Denver,DENV708BP1FH,6,2027-01,2027-06,3832,2991,4133,3893,Seasonal profile,No clear change
+2026-12-30,Jacksonville,JACK212BP1FH,1,2027-01,2027-01,888,535,942,643,Seasonal profile,No clear change
+2026-12-30,Jacksonville,JACK212BP1FH,3,2027-01,2027-03,2366,1288,2510,2163,Seasonal profile,No clear change
+2026-12-30,Jacksonville,JACK212BP1FH,6,2027-01,2027-06,4929,2948,5244,4791,Seasonal profile,No clear change
+2026-12-30,Las Vegas,LASV832BP1FH,1,2027-01,2027-01,651,351,657,523,Seasonal profile,No clear change
+2026-12-30,Las Vegas,LASV832BP1FH,3,2027-01,2027-03,2063,1384,2063,2169,Seasonal profile,No clear change
+2026-12-30,Las Vegas,LASV832BP1FH,6,2027-01,2027-06,3887,2509,3887,3899,Seasonal profile,No clear change
+2026-12-30,Miami,MIAM112BP1FH,1,2027-01,2027-01,442,331,557,453,Seasonal profile,No clear change
+2026-12-30,Miami,MIAM112BP1FH,3,2027-01,2027-03,1443,1245,1685,1422,Damped trend,No clear change
+2026-12-30,Miami,MIAM112BP1FH,6,2027-01,2027-06,3038,2690,3536,3112,Seasonal profile,No clear change
+2026-12-30,Chicago,CHIC917BP1FH,1,2027-01,2027-01,471,333,584,460,Seasonal profile,No clear change
+2026-12-30,Chicago,CHIC917BP1FH,3,2027-01,2027-03,1950,1751,2164,2062,Seasonal profile,No clear change
+2026-12-30,Chicago,CHIC917BP1FH,6,2027-01,2027-06,4605,4452,5038,4712,Seasonal profile,No clear change
+2026-12-30,New York,NEWY636BP1FH,1,2027-01,2027-01,817,533,870,1044,Seasonal profile,Below last year
+2026-12-30,New York,NEWY636BP1FH,3,2027-01,2027-03,2541,1741,2597,2880,Seasonal profile,No clear change
+2026-12-30,New York,NEWY636BP1FH,6,2027-01,2027-06,5004,3547,5452,5163,Seasonal profile,No clear change
+2026-12-30,Los Angeles–Anaheim,LOSA106BP1FH,1,2027-01,2027-01,868,755,1022,868,Same months last year,No clear change
+2026-12-30,Los Angeles–Anaheim,LOSA106BP1FH,3,2027-01,2027-03,3237,3033,3577,3237,Same months last year,No clear change
+2026-12-30,Los Angeles–Anaheim,LOSA106BP1FH,6,2027-01,2027-06,6619,6471,7120,6619,Same months last year,No clear change

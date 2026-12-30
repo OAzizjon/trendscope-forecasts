@@ -1,0 +1,34 @@
+name: Check 2027 permit outcomes
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 15 5,25 2-8 *'
+permissions:
+  contents: write
+concurrency: permit-outcomes
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check release window
+        id: window
+        run: |
+          case "$(date -u +%Y)" in
+            2026|2027) echo "active=yes" >> "$GITHUB_OUTPUT" ;;
+          esac
+      - if: steps.window.outputs.active == 'yes'
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - if: steps.window.outputs.active == 'yes'
+        run: |
+          node test.mjs
+          node score.mjs --update
+          git add RESULTS.md
+          for file in results-*m.json results-*m.csv; do
+            if test -f "$file"; then git add "$file"; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Record first complete permit outcomes for 2027"
+          git push
