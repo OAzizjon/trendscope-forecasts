@@ -19,6 +19,14 @@ export function observations(csv,id){
   return values;
 }
 
+export function coverage(data){
+  return Array.from({length:6},(_,i)=>{
+    const month=shift('2027-01',i);
+    const count=Object.values(markets).filter(({id})=>Number.isSafeInteger(data[id]?.[month])).length;
+    return '| '+month+' | '+count+' / 17 |';
+  });
+}
+
 export function score(h,series){
   const rows=issued.filter(x=>x.h===h);
   assert.equal(rows.length,17);
@@ -67,6 +75,9 @@ async function update(){
       report.push('| '+[labels[i],r.date,r.wape,r.baseline,r.hits+'/17','[CSV]('+csv+')'].join(' | ')+' |');
     }else report.push('| '+labels[i]+' | Pending | — | — | — | — |');
   }
+  report.push('', '## Monthly data availability', '',
+    'Counts show how many of the 17 FRED series have an observation for each month. The workflow updates this table when coverage changes. Only complete horizons receive a score.', '',
+    '| Month | Metros reporting |', '|:--|--:|', ...coverage(data));
   fs.writeFileSync('RESULTS.md',report.join('\n')+'\n');
 }
 if(process.argv[2]==='--update')await update();
