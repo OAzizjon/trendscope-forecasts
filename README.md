@@ -6,6 +6,8 @@
 
 How many single-family homes will local authorities authorize? The TrendScope engine estimates that count from monthly building permits. It cannot measure buyer interest, home sales or campaign performance.
 
+**Touring a new home?** These forecasts describe a metro. For a specific property, check what the builder offers. Use the [free two-home tour checklist](https://trendscope.obdazizjon.workers.dev/compare?src=github) to compare floor plans, included features and move-in dates. It runs in your browser and keeps your entries in the tab.
+
 ### One call to watch
 
 For the New York metro in January, the forecast is **817 units**, down from **1,044** in January 2026. The estimated range is 533–870. This is the only January metro where the engine flags a clear direction. All 17 Q1 signals are inconclusive. The table includes every result, including estimates that simply repeat last year.
